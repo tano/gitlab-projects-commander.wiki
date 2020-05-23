@@ -2,8 +2,8 @@ Welcome to the gitlab-projects-commander wiki!
 
 # Architecture
 ## Technologies
-Koin framework fo DI (https://github.com/InsertKoinIO/koin)
-
+- Koin framework fo DI (https://github.com/InsertKoinIO/koin)
+- CLI KT for manage commands https://ajalt.github.io/clikt/
 ## Component Responsibilities
 * GitLabService - API for different operations with GitLab 
 * UserNotifier - services for giving to user information on progress of operations with GitLab
